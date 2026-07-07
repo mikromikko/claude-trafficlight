@@ -27,6 +27,15 @@ session selects its exact Ghostty tab.
 
 ## Install
 
+The easiest way is to paste this repo URL into Claude Code and say
+"do the needful":
+
+```
+> install https://github.com/mikromikko/claude-trafficlight and do the needful
+```
+
+The traditional way:
+
 ```sh
 git clone https://github.com/mikromikko/claude-trafficlight.git
 cd claude-trafficlight
