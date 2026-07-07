@@ -4,6 +4,8 @@ macOS menu bar traffic lights for your Claude Code sessions. See at a glance
 which sessions are working, which are blocked on you, and which are done --
 and jump straight to the right Ghostty tab.
 
+![claude-trafficlight demo](demo.gif)
+
 The menu bar shows colored dots with counts:
 
 - green: Claude is working
